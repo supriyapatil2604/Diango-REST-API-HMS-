@@ -1,4 +1,4 @@
-# Diango-REST-API-HMS-
+# Diango-REST-API-HMS
 Developed a scalable RESTful API using Django Rest Framework (DRF) to manage HMS. The API supports CRUD operations, authentication, and secure data handling for web and mobile applications.  The system was designed using REST principles to ensure clean architecture, scalability, and easy integration with frontend application.
 
 
@@ -6,7 +6,7 @@ Key Responsibilities:
 
 Designed RESTful APIs using Django Rest Framework.
 
-Implemented CRUD operations for products, users, and orders.
+Implemented CRUD operations for Hospital Managment System.
 
 Developed authentication using JWT token-based authentication.
 
